@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/github/1502609756.svg)](https://doi.org/10.5281/zenodo.25401117)
 # Kron-Kirchhoff KV-Cache Reduction (`kron-kv-attention`)
 
 **`kron-kv-attention`** establishes a new application class for nonlinear Kirchhoff–Beckmann flow theory: **a temperature-free, scale-invariant power-law alternative to `Softmax` and Kron node reduction on single-hop bipartite attention graphs**.
